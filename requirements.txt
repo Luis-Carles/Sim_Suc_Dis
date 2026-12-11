@@ -1,0 +1,8 @@
+# Libraries
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+simpy
+jupyter
